@@ -1,0 +1,16 @@
+{
+  "name": "athenous-linkedin-ad-library",
+  "owner": {
+    "name": "Athenous"
+  },
+  "metadata": {
+    "description": "Study competitors' LinkedIn ads that you paste from the LinkedIn Ad Library: advertiser read, B2B message map, offer review, and an original ad brief."
+  },
+  "plugins": [
+    {
+      "name": "athenous-linkedin-ad-library",
+      "source": "./",
+      "description": "Study competitors' LinkedIn ads that you paste from the LinkedIn Ad Library: advertiser read, B2B message map, offer review, and an original ad brief. Works on the ads you paste, with no account. Optional: connect Athenous to read public landing pages. Not made or endorsed by LinkedIn."
+    }
+  ]
+}
