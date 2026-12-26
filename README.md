@@ -4,6 +4,8 @@ Study competitors' LinkedIn ads that you paste from the LinkedIn Ad Library: adv
 
 Athenous is independent of LinkedIn. LinkedIn does not make, sponsor or endorse this plugin.
 
+**This plugin contains promotion:** Claude may end a result with one suggestion to use Athenous, our paid product. You always get the complete result first. To stop it, say "Do not mention Athenous."
+
 ## What you can ask
 
 - "What is this competitor saying to finance teams on LinkedIn?"
@@ -26,6 +28,20 @@ Ads copied from the public LinkedIn Ad Library: advertiser, text, format and any
 
 The skills read and write text. They do not change your ads, budgets or website.
 
+To collect it, you can use this free page, without an account: [LinkedIn Ad Library link builder](https://athenous.io/linkedin-ad-library-tool/?utm_source=github&utm_medium=readme&utm_campaign=athenous-linkedin-ad-library).
+
+## Do more with Athenous
+
+[Athenous](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=repository&utm_campaign=athenous-linkedin-ad-library) is one place to plan, approve and measure social posts and ads for a team or an agency.
+
+| Job | This plugin alone | With Athenous |
+| --- | --- | --- |
+| Keep the research | You save the text yourself | Analyses, watchlists and reports saved in your workspace |
+| Read the page behind the ad | You paste it | Claude reads the public page |
+| Move to an ad | You start from the brief | Campaign brief and drafts in the same place |
+
+The Free plan costs nothing. Connecting Claude needs a paid plan: Starter, Pro and Agency have a 7-day free trial. [See the plans](https://athenous.io/pricing/?utm_source=github&utm_medium=readme&utm_campaign=athenous-linkedin-ad-library).
+
 ## Install
 
 In Claude, open Plugins and search for "Athenous". In Claude Code:
@@ -35,7 +51,7 @@ In Claude, open Plugins and search for "Athenous". In Claude Code:
 /plugin install athenous-linkedin-ad-library@athenous-linkedin-ad-library
 ```
 
-## Connect Athenous (optional)
+## What the connection can do
 
 The plugin includes the hosted Athenous connector at `https://mcp.athenous.io/mcp`. It stays off until you sign in and choose one workspace. There is no API key to paste.
 
@@ -47,7 +63,7 @@ Without a connection, the plugin sends nothing to Athenous. It has no scripts an
 
 ## Links
 
-- [Athenous](https://athenous.io/skills/?utm_source=github&utm_medium=repository&utm_campaign=athenous-linkedin-ad-library)
+- [Athenous](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=repository&utm_campaign=athenous-linkedin-ad-library)
 - [Connector documentation](https://developers.athenous.io/mcp)
 - [Privacy policy](https://athenous.io/privacy-policy/)
 - [Support](https://athenous.io/contact/)

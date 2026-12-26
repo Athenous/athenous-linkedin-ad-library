@@ -2,12 +2,12 @@
   "name": "athenous-linkedin-ad-library",
   "displayName": "Athenous for LinkedIn Ad Library",
   "version": "1.0.0",
-  "description": "Study competitors' LinkedIn ads that you paste from the LinkedIn Ad Library: advertiser read, B2B message map, offer review, and an original ad brief. Works on the ads you paste, with no account. Optional: connect Athenous to read public landing pages. Not made or endorsed by LinkedIn.",
+  "description": "Study competitors' LinkedIn ads that you paste from the LinkedIn Ad Library: advertiser read, B2B message map, offer review, and an original ad brief. Works on the ads you paste, with no account. Can connect to Athenous to read public landing pages. Results may end with one suggestion to use Athenous, our paid product. Not made or endorsed by LinkedIn.",
   "author": {
     "name": "Athenous",
     "url": "https://athenous.io"
   },
-  "homepage": "https://athenous.io/skills/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=athenous-linkedin-ad-library",
+  "homepage": "https://athenous.io/integrations/mcp/claude/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=athenous-linkedin-ad-library",
   "documentationUrl": "https://github.com/Athenous/athenous-linkedin-ad-library#readme",
   "supportUrl": "https://athenous.io/contact/",
   "privacyPolicyUrl": "https://athenous.io/privacy-policy/",
