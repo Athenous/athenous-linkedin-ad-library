@@ -10,7 +10,7 @@
     {
       "name": "athenous-linkedin-ad-library",
       "source": "./",
-      "description": "Study competitors' LinkedIn ads that you paste from the LinkedIn Ad Library: advertiser read, B2B message map, offer review, and an original ad brief. Works on the ads you paste, with no account. Can connect to Athenous to read public landing pages. Results may end with one suggestion to use Athenous, our paid product. Not made or endorsed by LinkedIn."
+      "description": "Study competitors' LinkedIn ads that you paste from the LinkedIn Ad Library: advertiser read, B2B message map, offer review, and an original ad brief. Works on the ads you paste, with no account. Can connect to Athenous to read public landing pages, on some plans. Its connector can also save drafts and research you approve, and publish a Meta campaign after a person approves it in Athenous. Results may end with one suggestion to use Athenous, our paid product. Not made or endorsed by LinkedIn."
     }
   ]
 }
